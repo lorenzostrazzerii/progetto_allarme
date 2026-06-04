@@ -1,18 +1,22 @@
 #include <LiquidCrystal.h>
 
 // Pulsante inserimento/disinserimento allarme
-const int allarme = 6;
+const int allarme = 21;
 
-// Sensori dell'impianto
-const int sensori[] = {7, 8, 9};
+// Sensori perimetrali
+const int sensoriPerimetrali[] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
 
-// Numero di sensori (primo sizeof = dimensione totale array secondo sizeof= dimensione di un elemento)
-const int NUM_SENSORI = sizeof(sensori) / sizeof(sensori[0]);
+// Sensori di movimento
+const int sensoriMovimento[] = {11, 12, 13, 14, 15, 16, 17, 18, 19, 20};
+
+// Numero sensori
+const int NUM_PERIMETRALI = sizeof(sensoriPerimetrali) / sizeof(sensoriPerimetrali[0]);
+const int NUM_MOVIMENTO = sizeof(sensoriMovimento) / sizeof(sensoriMovimento[0]);
 
 // LED che simula la sirena
 const int led = 13;
 
-// Stato dell'allarme (variabile boolean inserita)
+// Stato allarme
 bool allarmeInserito = false;
 
 LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
